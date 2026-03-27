@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <product id="P001">
+        <name>Smartphone X12</name>
+        <category>Mobile Phones</category>
+        <brand>TechNova</brand>
+        <price currency="INR">29999</price>
+        <stock>50</stock>
+        <description>6.5-inch display, 128GB storage, 5G enabled smartphone.</description>
+    </product>
+
+    <product id="P002">
+        <name>Wireless Headphones Pro</name>
+        <category>Accessories</category>
+        <brand>SoundMax</brand>
+        <price currency="INR">7999</price>
+        <stock>120</stock>
+        <description>Noise-cancelling over-ear headphones with 30-hour battery life.</description>
+    </product>
+
+    <product id="P003">
+        <name>Laptop UltraSlim 14</name>
+        <category>Laptops</category>
+        <brand>ComputeX</brand>
+        <price currency="INR">65999</price>
+        <stock>30</stock>
+        <description>Lightweight laptop with 14-inch display, 16GB RAM, and 512GB SSD.</description>
+    </product>
+
+    <product id="P004">
+        <name>Smartwatch FitPlus</name>
+        <category>Wearables</category>
+        <brand>FitGear</brand>
+        <price currency="INR">4999</price>
+        <stock>75</stock>
+        <description>Fitness smartwatch with heart rate monitor and GPS.</description>
+    </product>
+</catalog>
